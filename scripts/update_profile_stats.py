@@ -22,16 +22,16 @@ USERNAME = "angeldjsv"
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "profile-assets"
 DATA_FILE = ASSETS / "github-data.json"
-BG = "#0B1220"
-SURFACE = "#121C2D"
-LINE = "#26364E"
-INK = "#E8F0FB"
-MUTED = "#9CABBF"
-CYAN = "#5DD8FF"
-VIOLET = "#AA9CFF"
+BG = "#202020"
+SURFACE = "#292929"
+LINE = "#3D3D3D"
+INK = "#EBEBEB"
+MUTED = "#ADADAD"
+CYAN = "#B5CEA8"
+VIOLET = "#D7B990"
 COLORS = {
-    "Python": "#57C7F5", "HTML": "#F4A261", "CSS": "#A99BFF",
-    "Jupyter Notebook": "#F5CB73", "JavaScript": "#E8D66D",
+    "Python": "#B5CEA8", "HTML": "#D9A17E", "CSS": "#B3A1D1",
+    "Jupyter Notebook": "#E5C47F", "JavaScript": "#E8D66D",
     "PowerShell": "#74A6FF", "C#": "#B5A2FF",
 }
 EXTRA_COLORS = ["#76DBB5", "#F09ABA", "#A7C5E7", "#C9B997"]

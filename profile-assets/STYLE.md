@@ -1,19 +1,20 @@
-# Personal visual identity — Abyss / dark-first (working direction)
+# Personal visual identity — Graphite (working direction)
 
-The starting direction for Ángel Silva's personal identity is a deep navy / near-black foundation with restrained cyan accents and violet/mint semantic code highlights. It is intentionally not a recreation of another GitHub profile.
+Neutral charcoal with warm sage accents, subtle amber, and restrained IDE syntax colors. Designed for a dark-first professional presence, with no oversized banners or decorative stock imagery.
 
 | Role | Color |
 | --- | --- |
-| Background | `#0B1220` |
-| Surfaces | `#121C2D` |
-| Borders | `#26364E` |
-| Primary text | `#E8F0FB` |
-| Secondary text | `#9CABBF` |
-| Accent / main actions | `#5DD8FF` |
-| Secondary accent / code keys | `#AA9CFF` |
-| Code values | `#A6E5B8` |
-| Code constants | `#F8CC96` |
+| Background | `#1E1E1E` |
+| Secondary background | `#292929` |
+| Border | `#3D3D3D` |
+| Primary text | `#EBEBEB` |
+| Muted text | `#ADADAD` |
+| Primary accent | `#B5CEA8` |
+| Secondary accent | `#E5B779` |
+| Code names | `#9FC9E5` |
+| Code keywords | `#C6A7D8` |
+| Strings | `#D9A17E` |
 
-Typography: clear system sans for ordinary content, monospace for authentic code and technical information. Avoid oversized decorative banners, fake metric cards and unlabelled illustrations. Use dark-first surfaces, real project evidence, recognizable tool marks, restrained accents, and authentic data visualizations. GitHub retains the visitor's native theme; the custom editor and chart assets preserve their dark appearance in both modes.
+Use a natural greeting, concise positioning, a syntax-highlighted authentic Python profile, recognizable tool icons, compact project evidence, and data visualizations using the same neutral palette. GitHub's page theme remains under the viewer's control. Analytics use a verified public snapshot, refreshed manually.
 
-This is a working visual direction for review before changing the portfolio, CV or LinkedIn.
+The previous Abyss version remains in Git history. Do not extend Graphite to the portfolio until this direction is approved.
