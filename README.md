@@ -5,33 +5,45 @@
 I build and maintain the tools that make everyday operations work better — helping users, improving IT workflows, developing applications, and keeping systems reliable.
 
 <p>
-  <a href="https://angeldjsv.github.io/"><img src="profile-assets/links/portfolio.svg" height="34" alt="Portfolio"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/angeldjsv/"><img src="profile-assets/links/linkedin.svg" height="34" alt="LinkedIn"></a>
+  <a href="https://angeldjsv.github.io/"><img src="profile-assets/links/portfolio.svg" height="38" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/angeldjsv/"><img src="profile-assets/links/linkedin.svg" height="38" alt="LinkedIn"></a>
 </p>
 
 ## About me
 
-<a href="profile-assets/profile.py"><picture><source media="(max-width: 600px)" srcset="profile-assets/profile-mobile.svg"><img src="profile-assets/profile-editor.svg" width="100%" alt="Ángel Silva. TSU in Informatics, based in Venezuela. Skills include Windows, Linux, ITSM, Debian, SSH, networking, Python, Django, PySide6, SQL, MariaDB, SQLite, PowerShell and Apps Script."></picture></a>
+<a href="profile-assets/profile.py"><picture><source media="(max-width: 600px)" srcset="profile-assets/profile-mobile.svg"><img src="profile-assets/profile-editor.svg" width="100%" alt="Ángel Silva. TSU in Informatics, based in Venezuela. Skills include Windows, Linux, ITSM, Debian, SSH, networking, Python, Django, PySide6, SQL, MariaDB, SQLite, Excel, Power BI, PowerShell and Apps Script."></picture></a>
 
 ## Technologies I work with
 
-**Systems, ITSM & databases**
+**Systems & IT service management**
 
 <p>
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Windows-Dark.svg" height="40" alt="Windows" title="Windows">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Linux-Dark.svg" height="40" alt="Linux" title="Linux">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Debian-Dark.svg" height="40" alt="Debian" title="Debian">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/glpi-project/glpi/12.0/bugfixes/public/pics/logos/logo-GLPI-100-white.png"><img src="https://raw.githubusercontent.com/glpi-project/glpi/12.0/bugfixes/public/pics/logos/logo-GLPI-100-grey.png" height="40" alt="GLPI" title="GLPI"></picture>
+</p>
+
+Network troubleshooting · SSH & tunneling · systemd · Backup & recovery
+
+**Data & analytics**
+
+<p>
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/MySQL-Dark.svg" height="40" alt="MySQL" title="MySQL">
   <img src="profile-assets/tech/mariadb.svg" height="40" alt="MariaDB" title="MariaDB">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/SQLite.svg" height="40" alt="SQLite" title="SQLite">
+  <img src="profile-assets/tech/excel.svg" height="40" alt="Microsoft Excel" title="Microsoft Excel">
+  <img src="profile-assets/tech/powerbi.svg" height="40" alt="Power BI" title="Power BI">
 </p>
+
+SQL · Excel · Power BI · Reporting
 
 **Software development**
 
 <p>
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Python-Dark.svg" height="40" alt="Python" title="Python">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Django.svg" height="40" alt="Django" title="Django">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Flask-Dark.svg" height="40" alt="Flask" title="Flask">
   <img src="profile-assets/tech/qt.svg" height="40" alt="Qt / PySide6" title="Qt / PySide6">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CS.svg" height="40" alt="C#" title="C#">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/JavaScript.svg" height="40" alt="JavaScript" title="JavaScript">
@@ -68,12 +80,13 @@ I build and maintain the tools that make everyday operations work better — hel
 <details>
   <summary><strong>All tools and skills</strong></summary>
 
-  - **IT support & infrastructure:** Windows, Linux (Debian), ITSM (GLPI), network troubleshooting, OpenSSH, SSH tunneling, systemd, hardware support, asset inventory, backups and recovery.
-  - **Software development:** Python, C#, JavaScript, HTML, CSS, Bootstrap, Django, PySide6 / Qt, CustomTkinter.
-  - **Data & analytics:** SQL, MySQL, MariaDB, SQLite, Excel, Power BI, relational modeling, transactions, reporting.
+  - **IT support & infrastructure:** Windows, Linux (Debian), ITSM (GLPI), network troubleshooting, OpenSSH, SSH tunneling, systemd, user and system permissions, hardware support, service desk workflows, asset inventory, backup and recovery.
+  - **Software development:** Python, C#, VB.NET, JavaScript, HTML, CSS, Bootstrap, Django, Flask, PySide6 / Qt, CustomTkinter.
+  - **Data & analytics:** SQL, MySQL, MariaDB, SQLite, Excel, Power BI, relational modeling, SQL queries, transactions, dashboards and reporting.
   - **Automation & delivery:** PowerShell, Windows Task Scheduler, Google Apps Script, iOS Shortcuts, PyInstaller, Inno Setup.
   - **Development tools:** Git, GitHub, GitHub Actions, VS Code, Visual Studio.
   - **Google Workspace:** Gmail, Drive, Docs, Sheets, Slides, Forms, Calendar, Meet.
+  - **Other productivity tools:** Microsoft Visio, Canva.
 
 </details>
 

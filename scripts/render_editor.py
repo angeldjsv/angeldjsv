@@ -98,10 +98,15 @@ def editor(source, mobile=False):
 
 
 def links():
-    for text, w, color in [("Portfolio", 103, SAGE), ("LinkedIn", 103, BLUE)]:
-        write_svg("links/" + text.lower() + ".svg", w, 34, text, [
-            f'<rect width="{w}" height="34" rx="7" fill="{color}"/>',
-            label(w/2, 22.5, text, 15, "#191919", "middle", SANS, 700)
+    for text, fill, border in [
+        ("Portfolio", "#294A3A", "#608B70"),
+        ("LinkedIn", "#0A568C", "#3888C0"),
+    ]:
+        w, h = 142, 38
+        write_svg("links/" + text.lower() + ".svg", w, h, text, [
+            f'<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="7" fill="{fill}" stroke="{border}"/>',
+            label(w/2-9, 24.5, text, 15, "#FFFFFF", "middle", SANS, 700),
+            '<path d="M115 23L124 14M116 14H124V22" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>'
         ])
 
 

@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="103" height="34" viewBox="0 0 103 34" role="img"><title>LinkedIn</title>
-<rect width="103" height="34" rx="7" fill="#9FC9E5"/>
-<text x="51.5" y="22.5" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#191919">LinkedIn</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="38" viewBox="0 0 142 38" role="img"><title>LinkedIn</title>
+<rect x="0.5" y="0.5" width="141" height="37" rx="7" fill="#0A568C" stroke="#3888C0"/>
+<text x="62.0" y="24.5" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">LinkedIn</text>
+<path d="M115 23L124 14M116 14H124V22" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
 </svg>
