@@ -28,3 +28,9 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
+
+## Dark-first profile revision
+
+The editor frame, code panel, and analytics charts are original assets. The editable source for the code panel is `profile.py`; `../scripts/render_editor.py` renders it. `../scripts/update_profile_stats.py` generates the two analytics SVGs from aggregate public GitHub repository data.
+
+Individual Skill Icons are served from a pinned [Skill Icons commit](https://github.com/tandpfun/skill-icons/tree/7f7e691e71aec64e8354bf697835e009d1ad80f8). Additional Qt, MariaDB and Google application marks use [Simple Icons](https://github.com/simple-icons/simple-icons) paths, styled as dark tiles. These marks identify the respective technologies. GLPI's wordmark is displayed from the official [GLPI project repository](https://github.com/glpi-project/glpi).

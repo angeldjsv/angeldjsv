@@ -1,85 +1,143 @@
 <div align="center">
-  <a href="https://angeldjsv.github.io/">
-    <img src="profile-assets/header.png" width="100%" alt="Ángel Silva — Information Technology | IT Support, Systems & Automation | Python, SQL, Linux and ITSM">
-  </a>
+  <h1>Ángel Silva</h1>
+  <p><strong>IT Support · Information Systems · Infrastructure & Automation</strong></p>
+  <p>Python · SQL · Linux · ITSM</p>
 
-  <a href="https://angeldjsv.github.io/"><img src="profile-assets/portfolio.png" width="116" alt="Portfolio"></a>
-  <a href="https://angeldjsv.github.io/cv.html"><img src="profile-assets/resume.png" width="116" alt="Résumé"></a>
-  <a href="https://www.linkedin.com/in/angeldjsv/"><img src="profile-assets/linkedin.png" width="116" alt="LinkedIn"></a>
-  <a href="https://angeldjsv.github.io/index-es.html"><img src="profile-assets/espanol.png" width="116" alt="Portafolio en español"></a>
+<a href="https://angeldjsv.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-151F30?style=for-the-badge&logo=githubpages&logoColor=5DD8FF" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/angeldjsv/"><img src="https://img.shields.io/badge/LINKEDIN-151F30?style=for-the-badge&logo=linkedin&logoColor=5DD8FF" alt="LinkedIn"></a>
+<a href="https://angeldjsv.github.io/cv.html"><img src="https://img.shields.io/badge/R%C3%89SUM%C3%89-151F30?style=for-the-badge&logo=readme&logoColor=AA9CFF" alt="Résumé"></a>
+<a href="https://angeldjsv.github.io/index-es.html"><img src="https://img.shields.io/badge/ESPA%C3%91OL-151F30?style=for-the-badge&logoColor=AA9CFF" alt="Portfolio en español"></a>
+
 </div>
 
 ## About me
 
-I'm an IT professional who connects **technical support, information systems and automation** with the everyday needs of people and organizations.
+<a href="profile-assets/profile.py"><img src="profile-assets/profile-editor.svg" width="100%" alt="Profile written in Python: Ángel Silva, IT Support and Systems, Information Technology (TSU), Venezuela. Focus: ITSM, infrastructure and automation. Core stack: Python, SQL, Linux and GLPI. Open to work."></a>
 
-I enjoy solving operational problems, designing useful applications, organizing data and keeping systems running reliably. My experience spans help desk and IT service management, relational databases, Linux infrastructure and software development.
+I enjoy translating operational challenges into reliable technical solutions, from user support and IT services to software, databases and process automation.
 
-## Featured projects
+## Selected work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://angeldjsv.github.io/cantina-rr.html"><img src="profile-assets/cantina.png" width="100%" alt="Cantina Escolar R.R. desktop information system"></a>
-      <p><strong>From graduation project to production</strong></p>
-      <p>Sales, family accounts, payments, reporting and automated backups. Private production source and a Debian-hosted database; public demo uses fictitious data.</p>
-      <p><code>Python</code> <code>PySide6 / Qt</code> <code>MariaDB</code> <code>Linux</code></p>
-      <p><a href="https://angeldjsv.github.io/cantina-rr.html">Case study</a> · <a href="https://github.com/angeldjsv/cantina-rr-demo">Demo source</a></p>
-      <p><strong><a href="https://github.com/angeldjsv/cantina-rr-demo/releases/latest">Download Windows demo ↗</a></strong></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://angeldjsv.github.io/movieplus.html"><img src="profile-assets/movieplus.png" width="100%" alt="MoviePlus — film catalogue, personal library and reviews"></a>
-      <p><strong>Film discovery and personal libraries</strong></p>
-      <p>A web application with movie discovery, watchlists, reviews and automated TMDB catalogue imports.</p>
-      <p><code>Python</code> <code>Django</code> <code>SQLite</code> <code>TMDB API</code></p>
-      <p><a href="https://angeldjsv.github.io/movieplus.html">Case study</a> · <a href="https://github.com/angeldjsv/movieplus">Source code ↗</a></p>
-    </td>
-  </tr>
-</table>
+### [Cantina Escolar R.R. ↗](https://angeldjsv.github.io/cantina-rr.html)
 
-### Experience & practical solutions
+`DESKTOP APPLICATION` · `PRODUCTION DEPLOYMENT`
 
-- **IT service management · CEACA** — Contributed to a healthcare GLPI pilot: service catalog, ticket forms, permissions, IT asset inventory and support workflows.
-- **Linux homelab** — Built and maintain a Debian-based environment for MariaDB, SSH connectivity, automated backups and recovery.
-- **Personal finance automation** — Structured transaction logging through iOS Shortcuts, Google Apps Script and Google Sheets.
+An information system that grew from my graduation project into a working solution for sales, family accounts, payments, reporting and daily operations.
 
-## Technical toolkit
+`Windows client → SSH → Debian + MariaDB → Scheduled backups`
 
-<div align="center">
-  <img src="profile-assets/toolkit.png" width="100%" alt="Python, Django, C#, JavaScript, MySQL, SQLite, GLPI, Debian, Linux, PowerShell, Git and VS Code">
-</div>
+**Stack:** Python · PySide6 / Qt · MariaDB · Debian · PowerShell
 
-- **IT support & infrastructure:** GLPI · ITSM · Windows · Linux · SSH · Network troubleshooting · Hardware · Service desk · IT asset management
-- **Development & data:** Python · SQL · PySide6 / Qt · Django · MySQL · MariaDB · SQLite · Relational modeling
-- **Automation & delivery:** PowerShell · Google Apps Script · Git · Scheduled tasks · Backups · PyInstaller
+[Case study](https://angeldjsv.github.io/cantina-rr.html) · [Demo source](https://github.com/angeldjsv/cantina-rr-demo) · **[Download Windows demo](https://github.com/angeldjsv/cantina-rr-demo/releases/latest)**
+
+<sub>Standalone public demonstration with fictitious data. Production source remains private.</sub>
+
+### [MoviePlus ↗](https://angeldjsv.github.io/movieplus.html)
+
+`WEB APPLICATION` · `TMDB API INTEGRATION`
+
+Film discovery, personal libraries, custom lists, community reviews and automated metadata and poster imports.
+
+**Stack:** Python · Django · SQLite · HTML · CSS · TMDB API
+
+[Case study](https://angeldjsv.github.io/movieplus.html) · **[Source code](https://github.com/angeldjsv/movieplus)**
+
+### Experience & infrastructure
+
+- **CEACA · IT service management:** Contributed to a healthcare GLPI pilot for service catalogs, forms, tickets, permissions, IT asset inventory and support workflows.
+- **Linux homelab:** Debian-based infrastructure for MariaDB, SSH access, scheduled backups and recovery.
+- **Personal finance automation:** iOS Shortcuts, Google Apps Script and Google Sheets for structured transaction logging.
+
+## Tech stack
+
+**IT systems, support & data**
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/glpi-project/glpi/12.0/bugfixes/public/pics/logos/logo-GLPI-100-white.png"><img src="https://raw.githubusercontent.com/glpi-project/glpi/12.0/bugfixes/public/pics/logos/logo-GLPI-100-grey.png" height="43" alt="GLPI" title="GLPI"></picture>
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Windows-Dark.svg" height="43" alt="Windows" title="Windows">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Linux-Dark.svg" height="43" alt="Linux" title="Linux">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Debian-Dark.svg" height="43" alt="Debian" title="Debian">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Powershell-Dark.svg" height="43" alt="PowerShell" title="PowerShell">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/MySQL-Dark.svg" height="43" alt="MySQL" title="MySQL">
+  <img src="profile-assets/tech/mariadb.svg" height="43" alt="MariaDB" title="MariaDB">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/SQLite.svg" height="43" alt="SQLite" title="SQLite">
+</p>
+
+**Software development**
+
+<p>
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Python-Dark.svg" height="43" alt="Python" title="Python">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Django.svg" height="43" alt="Django" title="Django">
+  <img src="profile-assets/tech/qt.svg" height="43" alt="Qt / PySide6" title="Qt / PySide6">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CS.svg" height="43" alt="C#" title="C#">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/JavaScript.svg" height="43" alt="JavaScript" title="JavaScript">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/HTML.svg" height="43" alt="HTML5" title="HTML5">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CSS.svg" height="43" alt="CSS3" title="CSS3">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Bootstrap.svg" height="43" alt="Bootstrap" title="Bootstrap">
+</p>
+
+**Automation & development tools**
+
+<p>
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Git.svg" height="43" alt="Git" title="Git">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Github-Dark.svg" height="43" alt="GitHub" title="GitHub">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/GithubActions-Dark.svg" height="43" alt="GitHub Actions" title="GitHub Actions">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/VSCode-Dark.svg" height="43" alt="VS Code" title="VS Code">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/VisualStudio-Dark.svg" height="43" alt="Visual Studio" title="Visual Studio">
+  <img src="profile-assets/tech/googleappsscript.svg" height="43" alt="Google Apps Script" title="Google Apps Script">
+</p>
+
+**Google Workspace**
+
+<p>
+  <img src="profile-assets/tech/gmail.svg" height="43" alt="Gmail" title="Gmail">
+  <img src="profile-assets/tech/googledrive.svg" height="43" alt="Google Drive" title="Google Drive">
+  <img src="profile-assets/tech/googledocs.svg" height="43" alt="Google Docs" title="Google Docs">
+  <img src="profile-assets/tech/googlesheets.svg" height="43" alt="Google Sheets" title="Google Sheets">
+  <img src="profile-assets/tech/googleslides.svg" height="43" alt="Google Slides" title="Google Slides">
+  <img src="profile-assets/tech/googleforms.svg" height="43" alt="Google Forms" title="Google Forms">
+  <img src="profile-assets/tech/googlecalendar.svg" height="43" alt="Google Calendar" title="Google Calendar">
+  <img src="profile-assets/tech/googlemeet.svg" height="43" alt="Google Meet" title="Google Meet">
+</p>
+
+`ITSM` `SQL` `OpenSSH` `systemd` `Excel` `Power BI` `CustomTkinter` `Task Scheduler` `PyInstaller` `Inno Setup`
 
 <details>
-  <summary><strong>Explore my complete toolkit</strong></summary>
+  <summary><strong>Complete technical toolkit</strong></summary>
 
-  - **Programming & applications:** Python, C#, JavaScript, HTML, CSS, Django, PySide6 / Qt, CustomTkinter
-  - **Databases & analytics:** SQL, MySQL, MariaDB, SQLite, Excel, Power BI, transactions, reporting and relational modeling
-  - **Systems & IT services:** Windows, Debian, Linux, OpenSSH, systemd, GLPI, ITSM, connectivity troubleshooting, inventories, hardware support, backup and recovery
-  - **Automation & delivery:** PowerShell, Windows Task Scheduler, Google Apps Script, iOS Shortcuts, PyInstaller, Inno Setup
-  - **Development tools:** Git, GitHub, VS Code, Visual Studio
-  - **Google Workspace:** Gmail, Drive, Docs, Sheets, Slides, Forms, Calendar and Meet
+  - **IT support & infrastructure:** GLPI, ITSM, Windows, Debian, Linux, OpenSSH, systemd, network troubleshooting, hardware, asset inventory, backups and recovery.
+  - **Software development:** Python, C#, JavaScript, HTML, CSS, Bootstrap, Django, PySide6 / Qt, CustomTkinter.
+  - **Data & analytics:** SQL, MySQL, MariaDB, SQLite, Excel, Power BI, relational modeling, transactions, reporting.
+  - **Automation & delivery:** PowerShell, Windows Task Scheduler, Google Apps Script, iOS Shortcuts, PyInstaller, Inno Setup.
+  - **Development tools:** Git, GitHub, GitHub Actions, VS Code, Visual Studio.
+  - **Google Workspace:** Gmail, Drive, Docs, Sheets, Slides, Forms, Calendar, Meet.
 
 </details>
 
-## Let's connect
+## GitHub analytics
 
-I'm interested in opportunities in **IT support, systems analysis and administration, SQL and Python automation**, especially where technology helps improve operations.
+<p>
+  <img src="profile-assets/commit-activity.svg" width="100%" alt="Monthly authored commit activity over the last 12 calendar months, limited to public owned default branches.">
+  <img src="profile-assets/language-distribution.svg" width="100%" alt="Distribution of primary languages across public owned repositories.">
+</p>
+
+<sub>Based on public GitHub repository data. Commit counts are not the same as the full GitHub contributions graph; languages describe repositories, not proficiency.</sub>
+
+## Connect
+
+I'm interested in IT support, systems analysis and administration, SQL and Python automation opportunities.
 
 [LinkedIn](https://www.linkedin.com/in/angeldjsv/) · [Portfolio](https://angeldjsv.github.io/) · [Résumé](https://angeldjsv.github.io/cv.html) · [Email](mailto:angeldjsv@gmail.com)
 
 <details>
   <summary><strong>Leer en español</strong></summary>
 
-  Soy Ángel Silva, profesional de Informática. Combino soporte técnico, gestión de servicios TI, desarrollo de aplicaciones, bases de datos y automatización para resolver problemas operativos reales.
+  Soy Ángel Silva, profesional de Informática. Combino soporte técnico, gestión de servicios TI, desarrollo de aplicaciones, bases de datos y automatización para resolver necesidades operativas reales.
 
-  Mi proyecto Cantina Escolar R.R. evolucionó desde un trabajo especial de grado hasta un sistema desplegado en producción, con base de datos centralizada en Linux, acceso SSH y respaldos automatizados. La demo pública permite conocer el funcionamiento de la aplicación con datos ficticios, sin divulgar los datos operativos.
+  Mi sistema Cantina Escolar R.R. evolucionó desde un trabajo especial de grado hasta una aplicación desplegada en producción, con base de datos centralizada en Linux, conectividad SSH y respaldos automatizados. La demo pública permite conocer la aplicación con datos ficticios.
 
-  [Portafolio en español](https://angeldjsv.github.io/index-es.html) · [Consultar CV](https://angeldjsv.github.io/cv-es.html) · [Descargar demo de Windows](https://github.com/angeldjsv/cantina-rr-demo/releases/latest)
+  [Portafolio en español](https://angeldjsv.github.io/index-es.html) · [CV](https://angeldjsv.github.io/cv-es.html) · [Descargar demo](https://github.com/angeldjsv/cantina-rr-demo/releases/latest)
 
 </details>
 
-<!-- Profile artwork is hosted in this repository. Technology marks from Skill Icons; see profile-assets/ATTRIBUTION.md. -->
+<!-- Original profile editor and analytics are hosted in this repository. Icon credits: profile-assets/ATTRIBUTION.md. -->
