@@ -1,69 +1,133 @@
-"""Generate the dark, syntax-coloured profile card without external assets."""
+"""Generate Graphite's Python editor, text links and homelab diagram."""
+import ast
 import html
-from pathlib import Path
-root=Path(__file__).resolve().parents[1]
-assets=root/"profile-assets"
-assets.mkdir(exist_ok=True)
-bg="#1E1E1E"; panel="#292929"; border="#3D3D3D"; muted="#969696"; fg="#D4D4D4"
-cyan="#9FC9E5"; lavender="#C6A7D8"; green="#D9A17E"; orange="#E5C47F"
-# Highlight actual source rather than baking a disconnected screenshot.
 import io
-import tokenize
 import keyword
-source=(assets/"profile.py").read_text(encoding="utf-8")
-source_lines=source.splitlines()
-lines=[[] for _ in source_lines]
-positions=[0 for _ in source_lines]
-tokens=list(tokenize.generate_tokens(io.StringIO(source).readline))
-for index, token in enumerate(tokens):
-    typ,value,start_pos,end_pos,_=token
-    row,column=start_pos
-    end_row,end_column=end_pos
-    if row < 1 or row > len(source_lines) or row!=end_row or typ in (
-        tokenize.INDENT, tokenize.DEDENT, tokenize.NEWLINE, tokenize.NL, tokenize.ENDMARKER
-    ):
-        continue
-    line=source_lines[row-1]
-    if positions[row-1]<column:
-        lines[row-1].append((line[positions[row-1]:column],fg))
-    color=fg
-    if typ==tokenize.STRING:
-        following=tokens[index+1].string if index+1<len(tokens) else ""
-        color=lavender if following==":" else green
-    elif typ==tokenize.NAME:
-        color=lavender if keyword.iskeyword(value) else orange if value == "AngelSilva" else cyan
-    elif typ==tokenize.NUMBER:
-        color=orange
-    elif typ==tokenize.COMMENT:
-        color="#8FAF83"
-    lines[row-1].append((value,color))
-    positions[row-1]=end_column
-for i,line in enumerate(source_lines):
-    if positions[i]<len(line):
-        lines[i].append((line[positions[i]:],fg))
-def esc(t): return html.escape(t,quote=True)
-W=1280
-H=126+32*len(source_lines)
-p=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img"><title>Ángel Silva — profile.py</title><desc>Python class introducing Ángel Silva as an IT Support and Systems Analyst, with focus on ITSM, infrastructure, automation, and Linux and networking studies.</desc>']
-p += [f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="12" fill="{bg}" stroke="{border}" stroke-width="2"/>',
-      f'<path d="M17 1 H1263 Q1279 1 1279 17 V64 H1 V17 Q1 1 17 1" fill="{panel}"/>',
-      f'<line x1="1" y1="64" x2="1279" y2="64" stroke="{border}" stroke-width="1.5"/>',
-      f'<rect x="28" y="13" width="259" height="51" rx="8" fill="{bg}"/>',
-      f'<rect x="28" y="61" width="259" height="3" fill="#B5CEA8"/>',
-      f'<rect x="43" y="25" width="30" height="29" rx="6" fill="#383838"/>',
-      f'<text x="58" y="45" text-anchor="middle" fill="{cyan}" font-family="ui-monospace,Consolas,monospace" font-size="16" font-weight="700">py</text>',
-      f'<text x="90" y="45" fill="{fg}" font-family="ui-monospace,Consolas,monospace" font-size="24">profile.py</text>',
-      f'<text x="1241" y="43" text-anchor="end" fill="{muted}" font-family="ui-monospace,Consolas,monospace" font-size="20">PYTHON</text>',
-      f'<line x1="92" y1="81" x2="92" y2="{H-34}" stroke="{border}" stroke-width="1"/>']
-for i,line in enumerate(lines):
-    y=107+32*i
-    p.append(f'<text x="65" y="{y}" text-anchor="end" fill="{muted}" font-family="ui-monospace,Consolas,monospace" font-size="23">{i+1}</text>')
-    p.append(f'<text x="117" y="{y}" fill="{fg}" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="26" xml:space="preserve">')
-    for s,c in line:
-        p.append(f'<tspan fill="{c}">{esc(s)}</tspan>')
-    p.append("</text>")
-p += [f'<rect x="1" y="{H-34}" width="1278" height="33" fill="{panel}" rx="8"/>',
-      f'<circle cx="34" cy="{H-18}" r="5" fill="{cyan}"/>',
-      f'<text x="49" y="{H-12}" fill="{muted}" font-family="ui-monospace,Consolas,monospace" font-size="16">angeldjsv / profile.py</text>',
-      f'<text x="1240" y="{H-12}" text-anchor="end" fill="{muted}" font-family="ui-monospace,Consolas,monospace" font-size="16">UTF-8  ·  Python</text>','</svg>']
-(assets/"profile-editor.svg").write_text("".join(p)+"\n",encoding="utf-8")
+import tokenize
+from pathlib import Path
+
+ASSETS = Path(__file__).resolve().parents[1] / "profile-assets"
+MONO = "ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace"
+SANS = "Arial, Liberation Sans, sans-serif"
+BG, PANEL, LINE = "#1E1E1E", "#292929", "#404040"
+TEXT, DIM, SAGE = "#EBEBEB", "#A2A2A2", "#B5CEA8"
+BLUE, LILAC, AMBER, PEACH = "#9FC9E5", "#C6A7D8", "#E5B779", "#D9A17E"
+
+
+def label(x, y, value, size, color, anchor="start", font=MONO, weight=400):
+    return (f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-family="{font}" '
+            f'font-size="{size}" font-weight="{weight}" fill="{color}">'
+            f'{html.escape(value)}</text>')
+
+
+def write_svg(filename, w, h, title, body):
+    target = ASSETS / filename
+    target.parent.mkdir(exist_ok=True, parents=True)
+    target.write_text(
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" '
+        f'viewBox="0 0 {w} {h}" role="img"><title>{html.escape(title)}</title>\n'
+        + "\n".join(body) + "\n</svg>\n", encoding="utf-8"
+    )
+
+
+def token_color(t, following):
+    if t.type == tokenize.STRING:
+        return BLUE if following == ":" else PEACH
+    if t.type == tokenize.NAME:
+        if keyword.iskeyword(t.string):
+            return LILAC
+        return AMBER if t.string == "AngelSilva" else BLUE
+    if t.type == tokenize.OP and t.string in "[]{}":
+        return SAGE
+    return TEXT
+
+
+def compact_view(source):
+    """Use equivalent Python with two-space indentation on narrow screens."""
+    result = []
+    for line in source.splitlines():
+        indent = len(line) - len(line.lstrip())
+        code = line.strip()
+        if indent == 8 and '": [' in code:
+            key, items = code.split(": ", 1)
+            result += ["    " + key + ":", "      " + items]
+        else:
+            result.append(" " * (indent // 2) + code)
+    compact = "\n".join(result) + "\n"
+    assert ast.dump(ast.parse(source)) == ast.dump(ast.parse(compact))
+    return compact
+
+
+def editor(source, mobile=False):
+    lines = source.splitlines()
+    width, size, pitch, x = (738, 27, 38, 68) if mobile else (1080, 25, 32, 87)
+    height = 114 + len(lines) * pitch
+    spans = [[] for _ in lines]
+    tokens = list(tokenize.generate_tokens(io.StringIO(source).readline))
+    for i, t in enumerate(tokens):
+        if t.type in (tokenize.STRING, tokenize.NAME, tokenize.OP,
+                      tokenize.COMMENT, tokenize.NUMBER):
+            spans[t.start[0] - 1].append((t.start[1], t.string, token_color(t, tokens[i+1].string)))
+    out = [
+        f'<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="15" fill="{BG}" stroke="{LINE}" stroke-width="2"/>',
+        f'<path d="M16 1H{width-16}Q{width-1} 1 {width-1} 16V56H1V16Q1 1 16 1" fill="{PANEL}"/>',
+        f'<path d="M1 56H{width-1}" stroke="{LINE}"/>',
+        f'<path d="M18 56V17Q18 9 26 9H236Q244 9 244 17V56" fill="{BG}"/>',
+        f'<path d="M18 55H244" stroke="{SAGE}" stroke-width="3"/>',
+        label(39, 39, "py", 20, SAGE, weight=700),
+        label(83, 40, "profile.py", 23, TEXT),
+        label(width-26, 37, "Python", 20, DIM, "end"),
+        f'<path d="M{x-18} 73V{height-49}" stroke="{LINE}"/>',
+    ]
+    advance = size * .605
+    for i, words in enumerate(spans):
+        y = 94 + pitch * i
+        out.append(label(x-31, y, str(i+1), 19, DIM, "end"))
+        for col, word, color in words:
+            left = x + advance * col
+            assert left + len(word) * advance < width - 10, (word, i+1, width)
+            out.append(label(round(left, 2), y, word, size, color))
+    out += [
+        f'<path d="M1 {height-37}H{width-1}V{height-16}q0 15 -15 15H16q-15 0 -15 -15Z" fill="{PANEL}"/>',
+        f'<circle cx="23" cy="{height-19}" r="5" fill="{SAGE}"/>',
+        label(40, height-13, "angeldjsv / profile.py", 16, DIM),
+        label(width-25, height-13, "UTF-8", 16, DIM, "end")
+    ]
+    file = "profile-mobile.svg" if mobile else "profile-editor.svg"
+    write_svg(file, width, height, "Ángel Silva · profile.py", out)
+
+
+def links():
+    for text, w, color in [("Portfolio", 103, SAGE), ("LinkedIn", 103, BLUE),
+                           ("CV", 61, AMBER), ("Email", 82, LILAC)]:
+        write_svg("links/" + text.lower() + ".svg", w, 34, text, [
+            f'<rect width="{w}" height="34" rx="7" fill="{color}"/>',
+            label(w/2, 22.5, text, 15, "#191919", "middle", SANS, 700)
+        ])
+
+
+def homelab():
+    out = [f'<rect x="1" y="1" width="1078" height="180" rx="14" fill="{BG}" stroke="{LINE}" stroke-width="2"/>']
+    # Outline drawings represent the real client, server and backup copy.
+    monitor = 'M-28 -19H28V17H-28Z M0 17V26 M-13 26H13 M-28 8H28'
+    server = 'M-27 -22H27V-3H-27Z M-27 4H27V23H-27Z M-18 -12H-13 M-18 14H-13 M5 -12H17 M5 14H17'
+    copy = 'M-13 15H-22V-23H10V-13 M-12 -13H20V25H-12Z M-3 -1H11 M-3 7H11 M-3 15H6'
+    for x, name, detail, color, shape in [
+            (145, "Windows app", "Python · PySide6", BLUE, monitor),
+            (540, "Debian server", "MariaDB · Daily backups", SAGE, server),
+            (935, "Windows copy", "PowerShell", AMBER, copy)]:
+        out.append(f'<path d="{shape}" transform="translate({x} 55)" fill="none" stroke="{color}" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>')
+        out.extend([label(x, 117, name, 25, TEXT, "middle", SANS, 700),
+                    label(x, 148, detail, 20, "#BDBDBD", "middle", SANS)])
+    for x, text, color in [(342, "SSH tunnel", BLUE), (737, "At sign-in", AMBER)]:
+        out.append(label(x, 64, text, 21, color, "middle", SANS, 600))
+        out.append(f'<path d="M{x-108} 83h216m-9 -8 9 8 -9 8" stroke="{color}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>')
+    write_svg("homelab.svg", 1080, 182, "Cantina R.R. · Application, database and backup path", out)
+
+
+if __name__ == "__main__":
+    source = (ASSETS / "profile.py").read_text(encoding="utf-8")
+    editor(source)
+    editor(compact_view(source), mobile=True)
+    links()
+    homelab()

@@ -1,10 +1,21 @@
-# A little about me, in Python.
 class AngelSilva:
     role = "IT Support & Systems Analyst"
-    education = "TSU in Informatics"
     location = "Venezuela"
 
-    focus = ("ITSM", "Infrastructure", "Automation")
-    core = ("Python", "SQL", "Linux", "GLPI")
-    learning = ("Linux administration", "Networking")
-    open_to_work = True
+    building = [
+        "Cantina R.R. payment system",
+        "A Debian homelab for MariaDB",
+    ]
+
+    learning = [
+        "Linux service administration",
+        "Networking and SSH tunneling",
+        "Database backup and recovery",
+    ]
+
+    tech = {
+        "support": ["GLPI", "Windows", "Linux"],
+        "development": ["Python", "Django", "PySide6"],
+        "data": ["SQL", "MariaDB", "SQLite"],
+        "automation": ["PowerShell", "Apps Script"],
+    }

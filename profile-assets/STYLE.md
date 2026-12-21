@@ -1,4 +1,4 @@
-# Personal visual identity — Graphite (working direction)
+# Personal visual identity — Graphite
 
 Neutral charcoal with warm sage accents, subtle amber, and restrained IDE syntax colors. Designed for a dark-first professional presence, with no oversized banners or decorative stock imagery.
 
@@ -15,6 +15,8 @@ Neutral charcoal with warm sage accents, subtle amber, and restrained IDE syntax
 | Code keywords | `#C6A7D8` |
 | Strings | `#D9A17E` |
 
-Use a natural greeting, concise positioning, a syntax-highlighted authentic Python profile, recognizable tool icons, compact project evidence, and data visualizations using the same neutral palette. GitHub's page theme remains under the viewer's control. Analytics use a verified public snapshot, refreshed manually.
+The first row of links uses dark text on sage, light blue, warm amber and lavender. Each button carries only its destination name. Keep the waving hand in the greeting.
 
-The previous Abyss version remains in Git history. Do not extend Graphite to the portfolio until this direction is approved.
+Edit `profile-assets/profile.py` and run `python scripts/render_editor.py` to rebuild the desktop and narrow views, link buttons and homelab diagram. The Python source stays readable if the visitor opens the card. GitHub controls the page theme. The editor and charts keep their charcoal backgrounds.
+
+Analytics use the public snapshot in `github-data.json`. To redraw the existing snapshot, run `python scripts/update_profile_stats.py --render-only`.

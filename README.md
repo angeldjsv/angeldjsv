@@ -1,17 +1,19 @@
 # 👋 Hi, I'm Ángel Silva
 
-**IT Support & Systems Analyst · Software & Automation**
+**IT Support & Systems Analyst | Python · SQL · Linux · Automation | ITSM | Software Development**
 
-I build and maintain the tools that make everyday operations work better — helping users, improving IT workflows, developing applications, and keeping systems reliable.
+At CEACA, I helped configure GLPI so healthcare staff could report IT issues and request support. I also built [Cantina Escolar R.R.](https://angeldjsv.github.io/cantina-rr.html), a Python app that helps a school canteen track sales, payments and family balances.
 
-<a href="https://angeldjsv.github.io/"><img src="https://img.shields.io/badge/Portfolio-282828?style=flat-square&logo=githubpages&logoColor=B5CEA8" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/angeldjsv/"><img src="https://img.shields.io/badge/LinkedIn-282828?style=flat-square&logo=linkedin&logoColor=B5CEA8" alt="LinkedIn"></a>
-<a href="https://angeldjsv.github.io/cv.html"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-282828?style=flat-square&logo=readme&logoColor=E5B779" alt="Résumé"></a>
-<a href="https://angeldjsv.github.io/index-es.html"><img src="https://img.shields.io/badge/Espa%C3%B1ol-282828?style=flat-square&logoColor=E5B779" alt="Portafolio en español"></a>
+<p>
+  <a href="https://angeldjsv.github.io/"><img src="profile-assets/links/portfolio.svg" height="34" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/angeldjsv/"><img src="profile-assets/links/linkedin.svg" height="34" alt="LinkedIn"></a>&nbsp;
+  <a href="https://angeldjsv.github.io/cv.html"><img src="profile-assets/links/cv.svg" height="34" alt="CV"></a>&nbsp;
+  <a href="mailto:angeldjsv@gmail.com"><img src="profile-assets/links/email.svg" height="34" alt="Email"></a>
+</p>
 
-## A little about me
+## About me
 
-<a href="profile-assets/profile.py"><img src="profile-assets/profile-editor.svg" width="100%" alt="Python class AngelSilva. IT Support and Systems Analyst, TSU in Informatics, based in Venezuela. Focus: ITSM, infrastructure and automation. Core tools: Python, SQL, Linux and GLPI. Learning Linux administration and networking. Open to work."></a>
+<a href="profile-assets/profile.py"><picture><source media="(max-width: 600px)" srcset="profile-assets/profile-mobile.svg"><img src="profile-assets/profile-editor.svg" width="100%" alt="Ángel Silva, IT Support and Systems Analyst in Venezuela. Building a school payment system and a Debian homelab. Learning Linux administration, networking, SSH tunneling and database recovery. I use GLPI, Windows, Python, Django, PySide6, SQL, MariaDB, SQLite, PowerShell and Apps Script."></picture></a>
 
 ## Technologies I work with
 
@@ -65,13 +67,11 @@ I build and maintain the tools that make everyday operations work better — hel
   <img src="profile-assets/tech/googlemeet.svg" height="40" alt="Google Meet" title="Google Meet">
 </p>
 
-<sub>Also working with ITSM · SQL · OpenSSH · systemd · Excel · Power BI · CustomTkinter · Task Scheduler · PyInstaller · Inno Setup</sub>
-
 <details>
-  <summary><strong>Complete technical toolkit</strong></summary>
+  <summary><strong>All tools and skills</strong></summary>
 
-  - **IT support & infrastructure:** GLPI, ITSM, Windows, Debian, Linux, OpenSSH, systemd, network troubleshooting, hardware, asset inventory, backups and recovery.
-  - **Software development:** Python, C#, JavaScript, HTML, CSS, Bootstrap, Django, PySide6 / Qt, CustomTkinter.
+  - **IT support & infrastructure:** GLPI, ITSM, Windows, Debian, Linux, OpenSSH, SSH tunneling, systemd, network troubleshooting, hardware, asset inventory, backups and recovery.
+  - **Software development:** Python, C#, JavaScript, HTML, CSS, Bootstrap, Django (used in [MoviePlus](https://github.com/angeldjsv/movieplus)), PySide6 / Qt, CustomTkinter.
   - **Data & analytics:** SQL, MySQL, MariaDB, SQLite, Excel, Power BI, relational modeling, transactions, reporting.
   - **Automation & delivery:** PowerShell, Windows Task Scheduler, Google Apps Script, iOS Shortcuts, PyInstaller, Inno Setup.
   - **Development tools:** Git, GitHub, GitHub Actions, VS Code, Visual Studio.
@@ -79,45 +79,21 @@ I build and maintain the tools that make everyday operations work better — hel
 
 </details>
 
-## What I've built
+## Inside my Linux homelab
 
-| Project | From problem to solution |
-| :--- | :--- |
-| **[Cantina Escolar R.R.](https://angeldjsv.github.io/cantina-rr.html)**<br><sub>Desktop · Production deployment</sub> | Built a school canteen management system for sales, payments, family balances and daily reports. Evolved from my graduation project into a working production application.<br><br>`Python` `PySide6` `MariaDB` `Debian`<br><br>[Case study](https://angeldjsv.github.io/cantina-rr.html) · [Demo source](https://github.com/angeldjsv/cantina-rr-demo) · **[Windows demo](https://github.com/angeldjsv/cantina-rr-demo/releases/latest)** |
-| **[MoviePlus](https://angeldjsv.github.io/movieplus.html)**<br><sub>Web · API integration</sub> | A movie discovery platform with personal collections, custom lists, reviews and automated TMDB metadata imports.<br><br>`Python` `Django` `SQLite` `TMDB API`<br><br>[Case study](https://angeldjsv.github.io/movieplus.html) · [Source code](https://github.com/angeldjsv/movieplus) |
+I turned an old Samsung laptop into a **Debian server** and moved Cantina’s MariaDB database there. The Windows app opens an **SSH tunnel** automatically when it connects.
 
-<sub>The Cantina demo uses fictitious data; the production source remains private.</sub>
+<img src="profile-assets/homelab.svg" width="100%" alt="The Windows app connects to MariaDB on Debian through an SSH tunnel. The server creates daily backups. PowerShell copies a backup to Windows at sign-in.">
 
-### Beyond application development
+I learned to troubleshoot network routes, check Linux services with `systemd` and manage MariaDB permissions. I also set up daily backups on Debian and a PowerShell task that copies them to Windows at sign-in.
 
-- **IT service management — CEACA:** Helped shape a GLPI pilot for support requests, service catalogs, permissions, asset inventory and support workflows in a healthcare environment.
-- **Linux homelab:** Set up Debian infrastructure for MariaDB, SSH connectivity, automated backups and recovery.
-- **Workflow automation:** Built a personal finance logging workflow with iOS Shortcuts, Google Apps Script and Google Sheets.
+[Try the Windows demo with sample data](https://github.com/angeldjsv/cantina-rr-demo/releases/latest) · [Explore the demo code](https://github.com/angeldjsv/cantina-rr-demo)
 
 ## GitHub activity
 
 <p>
-  <img src="profile-assets/commit-activity.svg" width="100%" alt="Monthly authored commit activity over the last 12 calendar months, limited to public owned default branches.">
-  <img src="profile-assets/language-distribution.svg" width="100%" alt="Distribution of primary languages across public owned repositories.">
+  <img src="profile-assets/commit-activity.svg" width="100%" alt="My monthly commits to the default branches of my public repositories.">
+  <img src="profile-assets/language-distribution.svg" width="100%" alt="Primary languages by number of public repositories.">
 </p>
 
-<sub>Public repository snapshot, not all GitHub contributions. Languages reflect repositories, not proficiency.</sub>
-
-## Let's connect
-
-I'm open to opportunities in IT support, systems analysis and administration, SQL and Python automation.
-
-[LinkedIn](https://www.linkedin.com/in/angeldjsv/) · [Portfolio](https://angeldjsv.github.io/) · [Résumé](https://angeldjsv.github.io/cv.html) · [Email](mailto:angeldjsv@gmail.com)
-
-<details>
-  <summary><strong>Leer en español</strong></summary>
-
-  Soy Ángel Silva, profesional de Informática. Combino soporte técnico, gestión de servicios TI, desarrollo de aplicaciones, bases de datos y automatización para resolver necesidades operativas reales.
-
-  Mi sistema Cantina Escolar R.R. evolucionó desde un trabajo especial de grado hasta una aplicación desplegada en producción, con base de datos centralizada en Linux, conectividad SSH y respaldos automatizados. La demo pública permite conocer la aplicación con datos ficticios.
-
-  [Portafolio en español](https://angeldjsv.github.io/index-es.html) · [CV](https://angeldjsv.github.io/cv-es.html) · [Descargar demo](https://github.com/angeldjsv/cantina-rr-demo/releases/latest)
-
-</details>
-
-<!-- Original profile editor and analytics are hosted in this repository. Icon credits: profile-assets/ATTRIBUTION.md. -->
+<!-- Icon credits and licenses are in profile-assets/ATTRIBUTION.md. -->

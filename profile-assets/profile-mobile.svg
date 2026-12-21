@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="738" height="1064" viewBox="0 0 738 1064" role="img"><title>Ángel Silva · profile.py</title>
+<rect x="1" y="1" width="736" height="1062" rx="15" fill="#1E1E1E" stroke="#404040" stroke-width="2"/>
+<path d="M16 1H722Q737 1 737 16V56H1V16Q1 1 16 1" fill="#292929"/>
+<path d="M1 56H737" stroke="#404040"/>
+<path d="M18 56V17Q18 9 26 9H236Q244 9 244 17V56" fill="#1E1E1E"/>
+<path d="M18 55H244" stroke="#B5CEA8" stroke-width="3"/>
+<text x="39" y="39" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="20" font-weight="700" fill="#B5CEA8">py</text>
+<text x="83" y="40" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="23" font-weight="400" fill="#EBEBEB">profile.py</text>
+<text x="712" y="37" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="20" font-weight="400" fill="#A2A2A2">Python</text>
+<path d="M50 73V1015" stroke="#404040"/>
+<text x="37" y="94" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">1</text>
+<text x="68.0" y="94" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#C6A7D8">class</text>
+<text x="166.01" y="94" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#E5B779">AngelSilva</text>
+<text x="329.36" y="94" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">:</text>
+<text x="37" y="132" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">2</text>
+<text x="100.67" y="132" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#9FC9E5">role</text>
+<text x="182.34" y="132" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">=</text>
+<text x="215.02" y="132" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#D9A17E">&quot;IT Support &amp; Systems Analyst&quot;</text>
+<text x="37" y="170" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">3</text>
+<text x="100.67" y="170" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#9FC9E5">location</text>
+<text x="247.69" y="170" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">=</text>
+<text x="280.36" y="170" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#D9A17E">&quot;Venezuela&quot;</text>
+<text x="37" y="208" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">4</text>
+<text x="37" y="246" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">5</text>
+<text x="100.67" y="246" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#9FC9E5">building</text>
+<text x="247.69" y="246" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">=</text>
+<text x="280.36" y="246" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#B5CEA8">[</text>
+<text x="37" y="284" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">6</text>
+<text x="133.34" y="284" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#D9A17E">&quot;Cantina R.R. payment system&quot;</text>
+<text x="607.06" y="284" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">,</text>
+<text x="37" y="322" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">7</text>
+<text x="133.34" y="322" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#D9A17E">&quot;A Debian homelab for MariaDB&quot;</text>
+<text x="623.39" y="322" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">,</text>
+<text x="37" y="360" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">8</text>
+<text x="100.67" y="360" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#B5CEA8">]</text>
+<text x="37" y="398" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">9</text>
+<text x="37" y="436" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">10</text>
+<text x="100.67" y="436" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#9FC9E5">learning</text>
+<text x="247.69" y="436" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">=</text>
+<text x="280.36" y="436" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#B5CEA8">[</text>
+<text x="37" y="474" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">11</text>
+<text x="133.34" y="474" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#D9A17E">&quot;Linux service administration&quot;</text>
+<text x="623.39" y="474" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">,</text>
+<text x="37" y="512" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">12</text>
+<text x="133.34" y="512" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#D9A17E">&quot;Networking and SSH tunneling&quot;</text>
+<text x="623.39" y="512" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">,</text>
+<text x="37" y="550" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">13</text>
+<text x="133.34" y="550" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#D9A17E">&quot;Database backup and recovery&quot;</text>
+<text x="623.39" y="550" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">,</text>
+<text x="37" y="588" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">14</text>
+<text x="100.67" y="588" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#B5CEA8">]</text>
+<text x="37" y="626" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">15</text>
+<text x="37" y="664" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">16</text>
+<text x="100.67" y="664" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#9FC9E5">tech</text>
+<text x="182.34" y="664" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">=</text>
+<text x="215.02" y="664" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#B5CEA8">{</text>
+<text x="37" y="702" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">17</text>
+<text x="133.34" y="702" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#9FC9E5">&quot;support&quot;</text>
+<text x="280.36" y="702" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">:</text>
+<text x="37" y="740" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">18</text>
+<text x="166.01" y="740" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#B5CEA8">[</text>
+<text x="182.34" y="740" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#D9A17E">&quot;GLPI&quot;</text>
+<text x="280.36" y="740" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">,</text>
+<text x="313.02" y="740" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#D9A17E">&quot;Windows&quot;</text>
+<text x="460.04" y="740" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">,</text>
+<text x="492.71" y="740" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#D9A17E">&quot;Linux&quot;</text>
+<text x="607.06" y="740" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#B5CEA8">]</text>
+<text x="623.39" y="740" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">,</text>
+<text x="37" y="778" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">19</text>
+<text x="133.34" y="778" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#9FC9E5">&quot;development&quot;</text>
+<text x="345.69" y="778" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">:</text>
+<text x="37" y="816" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">20</text>
+<text x="166.01" y="816" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#B5CEA8">[</text>
+<text x="182.34" y="816" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#D9A17E">&quot;Python&quot;</text>
+<text x="313.02" y="816" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">,</text>
+<text x="345.69" y="816" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#D9A17E">&quot;Django&quot;</text>
+<text x="476.38" y="816" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">,</text>
+<text x="509.05" y="816" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#D9A17E">&quot;PySide6&quot;</text>
+<text x="656.06" y="816" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#B5CEA8">]</text>
+<text x="672.39" y="816" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">,</text>
+<text x="37" y="854" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">21</text>
+<text x="133.34" y="854" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#9FC9E5">&quot;data&quot;</text>
+<text x="231.35" y="854" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">:</text>
+<text x="37" y="892" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">22</text>
+<text x="166.01" y="892" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#B5CEA8">[</text>
+<text x="182.34" y="892" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#D9A17E">&quot;SQL&quot;</text>
+<text x="264.02" y="892" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">,</text>
+<text x="296.69" y="892" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#D9A17E">&quot;MariaDB&quot;</text>
+<text x="443.71" y="892" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">,</text>
+<text x="476.38" y="892" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#D9A17E">&quot;SQLite&quot;</text>
+<text x="607.06" y="892" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#B5CEA8">]</text>
+<text x="623.39" y="892" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">,</text>
+<text x="37" y="930" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">23</text>
+<text x="133.34" y="930" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#9FC9E5">&quot;automation&quot;</text>
+<text x="329.36" y="930" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">:</text>
+<text x="37" y="968" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">24</text>
+<text x="166.01" y="968" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#B5CEA8">[</text>
+<text x="182.34" y="968" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#D9A17E">&quot;PowerShell&quot;</text>
+<text x="378.37" y="968" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">,</text>
+<text x="411.04" y="968" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#D9A17E">&quot;Apps Script&quot;</text>
+<text x="623.39" y="968" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#B5CEA8">]</text>
+<text x="639.73" y="968" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#EBEBEB">,</text>
+<text x="37" y="1006" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="19" font-weight="400" fill="#A2A2A2">25</text>
+<text x="100.67" y="1006" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="27" font-weight="400" fill="#B5CEA8">}</text>
+<path d="M1 1027H737V1048q0 15 -15 15H16q-15 0 -15 -15Z" fill="#292929"/>
+<circle cx="23" cy="1045" r="5" fill="#B5CEA8"/>
+<text x="40" y="1051" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="16" font-weight="400" fill="#A2A2A2">angeldjsv / profile.py</text>
+<text x="713" y="1051" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="16" font-weight="400" fill="#A2A2A2">UTF-8</text>
+</svg>
