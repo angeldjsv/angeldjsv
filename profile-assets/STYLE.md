@@ -15,8 +15,8 @@ Neutral charcoal with warm sage accents, subtle amber, and restrained IDE syntax
 | Code keywords | `#C6A7D8` |
 | Strings | `#D9A17E` |
 
-The first row of links uses dark text on sage, light blue, warm amber and lavender. Each button carries only its destination name. Keep the waving hand in the greeting.
+The two profile links use dark text on sage and light blue. Keep the greeting and short headline. The profile introduces the main professional skill areas, with the project details and CV accessible through the portfolio.
 
-Edit `profile-assets/profile.py` and run `python scripts/render_editor.py` to rebuild the desktop and narrow views, link buttons and homelab diagram. The Python source stays readable if the visitor opens the card. GitHub controls the page theme. The editor and charts keep their charcoal backgrounds.
+Edit `profile-assets/profile.py` and run `python scripts/render_editor.py` to rebuild the desktop and narrow views, link buttons. The Python source stays readable if the visitor opens the card. GitHub controls the page theme. The editor and charts keep their charcoal backgrounds.
 
 Analytics use the public snapshot in `github-data.json`. To redraw the existing snapshot, run `python scripts/update_profile_stats.py --render-only`.

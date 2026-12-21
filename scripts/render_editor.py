@@ -1,4 +1,4 @@
-"""Generate Graphite's Python editor, text links and homelab diagram."""
+"""Generate Graphite's Python editor, and profile links."""
 import ast
 import html
 import io
@@ -98,31 +98,11 @@ def editor(source, mobile=False):
 
 
 def links():
-    for text, w, color in [("Portfolio", 103, SAGE), ("LinkedIn", 103, BLUE),
-                           ("CV", 61, AMBER), ("Email", 82, LILAC)]:
+    for text, w, color in [("Portfolio", 103, SAGE), ("LinkedIn", 103, BLUE)]:
         write_svg("links/" + text.lower() + ".svg", w, 34, text, [
             f'<rect width="{w}" height="34" rx="7" fill="{color}"/>',
             label(w/2, 22.5, text, 15, "#191919", "middle", SANS, 700)
         ])
-
-
-def homelab():
-    out = [f'<rect x="1" y="1" width="1078" height="180" rx="14" fill="{BG}" stroke="{LINE}" stroke-width="2"/>']
-    # Outline drawings represent the real client, server and backup copy.
-    monitor = 'M-28 -19H28V17H-28Z M0 17V26 M-13 26H13 M-28 8H28'
-    server = 'M-27 -22H27V-3H-27Z M-27 4H27V23H-27Z M-18 -12H-13 M-18 14H-13 M5 -12H17 M5 14H17'
-    copy = 'M-13 15H-22V-23H10V-13 M-12 -13H20V25H-12Z M-3 -1H11 M-3 7H11 M-3 15H6'
-    for x, name, detail, color, shape in [
-            (145, "Windows app", "Python · PySide6", BLUE, monitor),
-            (540, "Debian server", "MariaDB · Daily backups", SAGE, server),
-            (935, "Windows copy", "PowerShell", AMBER, copy)]:
-        out.append(f'<path d="{shape}" transform="translate({x} 55)" fill="none" stroke="{color}" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>')
-        out.extend([label(x, 117, name, 25, TEXT, "middle", SANS, 700),
-                    label(x, 148, detail, 20, "#BDBDBD", "middle", SANS)])
-    for x, text, color in [(342, "SSH tunnel", BLUE), (737, "At sign-in", AMBER)]:
-        out.append(label(x, 64, text, 21, color, "middle", SANS, 600))
-        out.append(f'<path d="M{x-108} 83h216m-9 -8 9 8 -9 8" stroke="{color}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>')
-    write_svg("homelab.svg", 1080, 182, "Cantina R.R. · Application, database and backup path", out)
 
 
 if __name__ == "__main__":
@@ -130,4 +110,3 @@ if __name__ == "__main__":
     editor(source)
     editor(compact_view(source), mobile=True)
     links()
-    homelab()
